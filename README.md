@@ -1,5 +1,5 @@
 #  About Me:
-I am currently working on Generative AI and leveraging the power of LLMs to create smart systems.<br>I am also looking to learn the basics of MERN stack.<br><br>Feel free to contact me and collaborate on ML and AI Projects!
+I am currently working on Generative AI and leveraging the power of LLMs to create smart systems.<br><br>Feel free to contact me and collaborate on ML and AI Projects!
 
 
 ## 🌐 Socials:
